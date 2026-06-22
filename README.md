@@ -1,0 +1,2 @@
+# painel-monitoramento
+camera publica
